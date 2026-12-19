@@ -39,23 +39,31 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build image
         run: docker build -t task-manager:ci .
+
+      # FIX 1 : l'action trivy-action@0.28.0 n'existe pas, on lance Trivy via Docker
       - name: Trivy image scan
-        uses: aquasecurity/trivy-action@0.28.0
-        with:
-          image-ref: task-manager:ci
-          severity: CRITICAL
-          exit-code: "0"
+        run: |
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
+            aquasec/trivy:latest image --severity CRITICAL --exit-code 0 task-manager:ci
+
+      # FIX 2 : nom du cluster fixé à "kind" pour que "kind load" le retrouve
       - uses: helm/kind-action@v1
+        with:
+          cluster_name: kind
+
       - name: Deploy to kind
         run: |
-          kind load docker-image task-manager:ci
+          kind load docker-image task-manager:ci --name kind
           sed -i 's|image: .*|image: task-manager:ci|' k8s/deployment.yaml
           kubectl apply -f k8s/
           kubectl rollout status deployment/task-manager --timeout=120s
+
+      # FIX 3 : nohup pour que le port-forward reste actif pendant les étapes suivantes
       - name: Port-forward
         run: |
-          kubectl port-forward svc/task-manager 3000:80 &
+          nohup kubectl port-forward svc/task-manager 3000:80 > port-forward.log 2>&1 &
           for i in $(seq 1 20); do curl -sf localhost:3000/health && break || sleep 2; done
+
       - name: DAST (OWASP ZAP API scan from openapi.yaml)
         run: |
           mkdir -p zap-out && chmod 777 zap-out
