@@ -1,0 +1,13 @@
+{"timestamp":"2026-12-19T18:36:14.717Z","level":"info","message":"Task API running on http://localhost:3000"}
+{"timestamp":"2026-12-19T18:36:16.458Z","level":"info","message":"request","method":"GET","route":"/api/tasks","statusCode":200,"durationSeconds":0.0043,"traceId":"093c95c546454d8de86a9d4e3d607526"}
+{"type":"span","name":"GET /api/tasks","traceId":"093c95c546454d8de86a9d4e3d607526","spanId":"622d0a5089e7e05d","durationMs":7.59,"route":"/api/tasks","statusCode":200}
+{"type":"span","name":"request handler","traceId":"093c95c546454d8de86a9d4e3d607526","spanId":"93d8e48da9d6ba0e","parentSpanId":"622d0a5089e7e05d","durationMs":5.198,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T18:36:16.476Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0032,"traceId":"57e4f3743c15beae2d859c8cac70097b"}
+{"type":"span","name":"POST /api/tasks","traceId":"57e4f3743c15beae2d859c8cac70097b","spanId":"d14725d63cbc7488","durationMs":9.78,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"57e4f3743c15beae2d859c8cac70097b","spanId":"c35cda85f12f453c","parentSpanId":"d14725d63cbc7488","durationMs":3.244,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T18:36:16.481Z","level":"info","message":"request","method":"GET","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0009,"traceId":"d56d716264cc9024c8f37ef277091bb6"}
+{"type":"span","name":"GET /api/tasks/:id","traceId":"d56d716264cc9024c8f37ef277091bb6","spanId":"c7b9efeba3a66f2a","durationMs":1.295,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"d56d716264cc9024c8f37ef277091bb6","spanId":"cc2f54e73255c912","parentSpanId":"c7b9efeba3a66f2a","durationMs":0.903,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T18:36:16.488Z","level":"info","message":"request","method":"GET","route":"/api/tasks","statusCode":200,"durationSeconds":0.0005,"traceId":"5f7bab9585692c0f63261b720b00e3da"}
+{"type":"span","name":"GET /api/tasks","traceId":"5f7bab9585692c0f63261b720b00e3da","spanId":"48609f6cddccc34f","durationMs":0.922,"route":"/api/tasks","statusCode":200}
+{"type":"span","name":"request handler","traceId":"5f7bab9585692c0f63261b720b00e3da","spanId":"0f0428ce5a25cabc","parentSpanId":"48609f6cddccc34f","durationMs":0.702,"route":"/api/tasks"}
