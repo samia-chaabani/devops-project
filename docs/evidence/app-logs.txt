@@ -1,0 +1,301 @@
+{"timestamp":"2026-12-19T21:44:45.793Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"c80c4086e791f01393e16d786b2ffa3e"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"c80c4086e791f01393e16d786b2ffa3e","spanId":"ad79ae3326146087","durationMs":1.722,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"c80c4086e791f01393e16d786b2ffa3e","spanId":"10008dd1d9557f44","parentSpanId":"ad79ae3326146087","durationMs":1.278,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.798Z","level":"info","message":"request","method":"DELETE","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"7d2b99d03468806416810abfd17c37e7"}
+{"type":"span","name":"DELETE","traceId":"7d2b99d03468806416810abfd17c37e7","spanId":"ee35684e7b20ca98","durationMs":0.841,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:45.802Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.001,"traceId":"a3ba4ee4fcb98f819f9837812719d688"}
+{"type":"span","name":"POST /api/tasks","traceId":"a3ba4ee4fcb98f819f9837812719d688","spanId":"4e1167139ff6b201","durationMs":1.718,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"a3ba4ee4fcb98f819f9837812719d688","spanId":"494a11e39fc695e3","parentSpanId":"4e1167139ff6b201","durationMs":3.185,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.807Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0009,"traceId":"c892e97a6e6e4a88461655c1764704bc"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"c892e97a6e6e4a88461655c1764704bc","spanId":"9704ec83e29b4fd4","durationMs":1.37,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"c892e97a6e6e4a88461655c1764704bc","spanId":"8b1c11760948efe8","parentSpanId":"9704ec83e29b4fd4","durationMs":1.066,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.808Z","level":"info","message":"request","method":"DELETE","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"34f67416361b240a9604dd2919475d72"}
+{"type":"span","name":"DELETE","traceId":"34f67416361b240a9604dd2919475d72","spanId":"385f13740784686d","durationMs":1.049,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:45.873Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.063,"traceId":"7f9aea0511c9fc6bb97db5ae33506b37"}
+{"type":"span","name":"POST /api/tasks","traceId":"7f9aea0511c9fc6bb97db5ae33506b37","spanId":"26d3ab535ba1bcc8","durationMs":63.572,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"7f9aea0511c9fc6bb97db5ae33506b37","spanId":"bcc1d46d9813942f","parentSpanId":"26d3ab535ba1bcc8","durationMs":63.231,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.874Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"8a60784359b958316f2dad79ea7c5fb9"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"8a60784359b958316f2dad79ea7c5fb9","spanId":"60a84088cb0ea667","durationMs":0.795,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"8a60784359b958316f2dad79ea7c5fb9","spanId":"b094fa6b32f38ed0","parentSpanId":"60a84088cb0ea667","durationMs":0.468,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.878Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"9a5401ef0874efe041d271a783c5b394"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"9a5401ef0874efe041d271a783c5b394","spanId":"0f82e91b620522be","durationMs":0.748,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"9a5401ef0874efe041d271a783c5b394","spanId":"a232ccc0bcdbf13a","parentSpanId":"0f82e91b620522be","durationMs":0.587,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.882Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0005,"traceId":"3b0906227b7a680cc1734b024dfd91ef"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"3b0906227b7a680cc1734b024dfd91ef","spanId":"d8c8d58c847e17c0","durationMs":0.91,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"3b0906227b7a680cc1734b024dfd91ef","spanId":"9a9e2a2c6f3cd970","parentSpanId":"d8c8d58c847e17c0","durationMs":0.523,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.890Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0006,"traceId":"2d2be7d1239f7af1555d54b76f2e7233"}
+{"type":"span","name":"GET /","traceId":"2d2be7d1239f7af1555d54b76f2e7233","spanId":"b3d3088c763dff55","durationMs":0.945,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:45.893Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"9b04f27378e519455d535f7d2539f601"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"9b04f27378e519455d535f7d2539f601","spanId":"e39135b3415c779b","durationMs":1.375,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"9b04f27378e519455d535f7d2539f601","spanId":"1f851ccf6bd85aa2","parentSpanId":"e39135b3415c779b","durationMs":1.086,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.895Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"30497ce94687456c66204c21392eb833"}
+{"type":"span","name":"POST /api/tasks","traceId":"30497ce94687456c66204c21392eb833","spanId":"8409c5e0c0e1a65e","durationMs":2.463,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"30497ce94687456c66204c21392eb833","spanId":"9f8605813bc6613a","parentSpanId":"8409c5e0c0e1a65e","durationMs":2.308,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.897Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"4fc75d7b43b596aeedfbabc319fd6b6f"}
+{"type":"span","name":"GET","traceId":"4fc75d7b43b596aeedfbabc319fd6b6f","spanId":"a9684e1a5b7c8f93","durationMs":0.897,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:45.900Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"14f975969b2a87f89ecc0c22613b10c9"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"14f975969b2a87f89ecc0c22613b10c9","spanId":"ac035ab073ffe38c","durationMs":1.74,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"14f975969b2a87f89ecc0c22613b10c9","spanId":"5a1aa34b49e222e5","parentSpanId":"ac035ab073ffe38c","durationMs":1.542,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.902Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"0343af4691aa88e4f919fad7af82058e"}
+{"type":"span","name":"POST /api/tasks","traceId":"0343af4691aa88e4f919fad7af82058e","spanId":"409d90a6e0e2ebd3","durationMs":1.109,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"0343af4691aa88e4f919fad7af82058e","spanId":"1f0ecc93f4c3c488","parentSpanId":"409d90a6e0e2ebd3","durationMs":0.931,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.906Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"45b41c6c0db2218761a3605332c9a6bd"}
+{"type":"span","name":"POST /api/tasks","traceId":"45b41c6c0db2218761a3605332c9a6bd","spanId":"f877b8278bdaaf0e","durationMs":0.978,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"45b41c6c0db2218761a3605332c9a6bd","spanId":"1464a68ea9bec71e","parentSpanId":"f877b8278bdaaf0e","durationMs":0.609,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.908Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"7d79f576892ab2def56a4e023bb97e8f"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"7d79f576892ab2def56a4e023bb97e8f","spanId":"5d65efc19b0bc2df","durationMs":0.843,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"7d79f576892ab2def56a4e023bb97e8f","spanId":"5731c896dfb745ca","parentSpanId":"5d65efc19b0bc2df","durationMs":0.493,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.912Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"a75206c337d6c04efea214dc09013180"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"a75206c337d6c04efea214dc09013180","spanId":"714e99f3b7ba1232","durationMs":0.827,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"a75206c337d6c04efea214dc09013180","spanId":"85dc80e49a11b22d","parentSpanId":"714e99f3b7ba1232","durationMs":45.115,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.957Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0004,"traceId":"708e7b5b3bac1d6de0c04d572f573fe8"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"708e7b5b3bac1d6de0c04d572f573fe8","spanId":"20ca927efdf2088e","durationMs":0.782,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"708e7b5b3bac1d6de0c04d572f573fe8","spanId":"223461db6ba240cd","parentSpanId":"20ca927efdf2088e","durationMs":0.496,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.959Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"0a279680ef9f7f3acbd2905c1980707b"}
+{"type":"span","name":"POST /api/tasks","traceId":"0a279680ef9f7f3acbd2905c1980707b","spanId":"329010f678891843","durationMs":0.876,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"0a279680ef9f7f3acbd2905c1980707b","spanId":"588f4315f4be836b","parentSpanId":"329010f678891843","durationMs":0.553,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.961Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"d082f6c7431f0d69cbab2ab0c0e65690"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"d082f6c7431f0d69cbab2ab0c0e65690","spanId":"94024a702748a48f","durationMs":0.759,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"d082f6c7431f0d69cbab2ab0c0e65690","spanId":"801b331648f66a10","parentSpanId":"94024a702748a48f","durationMs":0.568,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.964Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"c69c58196b1ce290305d7f3be8260966"}
+{"type":"span","name":"POST /api/tasks","traceId":"c69c58196b1ce290305d7f3be8260966","spanId":"2ff18dcee59b2f05","durationMs":0.913,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"c69c58196b1ce290305d7f3be8260966","spanId":"39dee7c30c0ccbbb","parentSpanId":"2ff18dcee59b2f05","durationMs":0.443,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.965Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"5d12e871c2777aa0d6d25c93093ac23b"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"5d12e871c2777aa0d6d25c93093ac23b","spanId":"aaa3bb3ecf0a6ad3","durationMs":8.09,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"5d12e871c2777aa0d6d25c93093ac23b","spanId":"483c512f262416ce","parentSpanId":"aaa3bb3ecf0a6ad3","durationMs":7.725,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.973Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0003,"traceId":"21853cd0d403a7b43b85fb9c44f0bf56"}
+{"type":"span","name":"POST /api/tasks","traceId":"21853cd0d403a7b43b85fb9c44f0bf56","spanId":"66584e102f84d4df","durationMs":0.661,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"21853cd0d403a7b43b85fb9c44f0bf56","spanId":"4913fa6ca0345f5b","parentSpanId":"66584e102f84d4df","durationMs":0.437,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.974Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"74f4c5dfe7f0310b6c1949fe46365d9b"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"74f4c5dfe7f0310b6c1949fe46365d9b","spanId":"8de564c9168bbe76","durationMs":0.686,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"74f4c5dfe7f0310b6c1949fe46365d9b","spanId":"b4fd1a5cfb361c3c","parentSpanId":"8de564c9168bbe76","durationMs":0.437,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.977Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"eab3a8d598cab2b08970a5f698bbd912"}
+{"type":"span","name":"POST /api/tasks","traceId":"eab3a8d598cab2b08970a5f698bbd912","spanId":"aa321dcb2a1d40f6","durationMs":0.945,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"eab3a8d598cab2b08970a5f698bbd912","spanId":"72c0c6c67baabb23","parentSpanId":"aa321dcb2a1d40f6","durationMs":0.643,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.978Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"96ed42cea3cb231e490556f827d4799a"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"96ed42cea3cb231e490556f827d4799a","spanId":"4ba85e85ba4d6d14","durationMs":0.741,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"96ed42cea3cb231e490556f827d4799a","spanId":"dad40368498ab769","parentSpanId":"4ba85e85ba4d6d14","durationMs":0.489,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.981Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0003,"traceId":"f344c64ef278a09b787916f2e6bd72d9"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"f344c64ef278a09b787916f2e6bd72d9","spanId":"98e4ec174cfd773b","durationMs":0.778,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"f344c64ef278a09b787916f2e6bd72d9","spanId":"979328128ae35bf7","parentSpanId":"98e4ec174cfd773b","durationMs":0.488,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.983Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"f38e43baa0bd5fc0d81f7716bd61778b"}
+{"type":"span","name":"POST /api/tasks","traceId":"f38e43baa0bd5fc0d81f7716bd61778b","spanId":"9dacb301b36e5f48","durationMs":1.401,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"f38e43baa0bd5fc0d81f7716bd61778b","spanId":"5b393e7c79bfc13f","parentSpanId":"9dacb301b36e5f48","durationMs":1.064,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.985Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0005,"traceId":"32505094910e43dfb30cdc20bc9acb3d"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"32505094910e43dfb30cdc20bc9acb3d","spanId":"34f6262c4cce5803","durationMs":1.135,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"32505094910e43dfb30cdc20bc9acb3d","spanId":"7074acff1e4047a5","parentSpanId":"34f6262c4cce5803","durationMs":0.821,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.988Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0005,"traceId":"68141bbb8544d50de11d1c181e521cf4"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"68141bbb8544d50de11d1c181e521cf4","spanId":"de4f7f606bd5ef57","durationMs":0.997,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"68141bbb8544d50de11d1c181e521cf4","spanId":"ebf7ec29ce29ce77","parentSpanId":"de4f7f606bd5ef57","durationMs":0.785,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:45.990Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"865dc92bc439a63db85a83f46c21b020"}
+{"type":"span","name":"POST /api/tasks","traceId":"865dc92bc439a63db85a83f46c21b020","spanId":"4f69fed55c9901bb","durationMs":1.116,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"865dc92bc439a63db85a83f46c21b020","spanId":"6f60b57626b5ae4b","parentSpanId":"4f69fed55c9901bb","durationMs":0.698,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:45.997Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0007,"traceId":"60cfcac572acf73d71bd64c76da31cdd"}
+{"type":"span","name":"POST /api/tasks","traceId":"60cfcac572acf73d71bd64c76da31cdd","spanId":"8ea9bb8e8cec2249","durationMs":1.337,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"60cfcac572acf73d71bd64c76da31cdd","spanId":"e3609ac4d64f3b18","parentSpanId":"8ea9bb8e8cec2249","durationMs":0.991,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.001Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"3990f370969534769a2ca66a48401a89"}
+{"type":"span","name":"POST /api/tasks","traceId":"3990f370969534769a2ca66a48401a89","spanId":"15919a41942064af","durationMs":1.089,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"3990f370969534769a2ca66a48401a89","spanId":"70225f440335ee76","parentSpanId":"15919a41942064af","durationMs":0.908,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.006Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0007,"traceId":"a24670c774cc1ce46579c367f7e8ffcc"}
+{"type":"span","name":"POST /api/tasks","traceId":"a24670c774cc1ce46579c367f7e8ffcc","spanId":"655aa62ca4afeb85","durationMs":1.3,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"a24670c774cc1ce46579c367f7e8ffcc","spanId":"0ad9b1302c9df3a3","parentSpanId":"655aa62ca4afeb85","durationMs":1.056,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.012Z","level":"info","message":"request","method":"DELETE","route":"/api/tasks/:id","statusCode":200,"durationSeconds":0.0008,"traceId":"1a25d04e608d0a975d97644e6c986ea3"}
+{"type":"span","name":"DELETE /api/tasks/:id","traceId":"1a25d04e608d0a975d97644e6c986ea3","spanId":"0c0f865431406e23","durationMs":1.287,"route":"/api/tasks/:id","statusCode":200}
+{"type":"span","name":"request handler","traceId":"1a25d04e608d0a975d97644e6c986ea3","spanId":"44b8deebfdcd7fab","parentSpanId":"0c0f865431406e23","durationMs":1.145,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.057Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0425,"traceId":"b75adeb571e079223c59b5f5f0f7357a"}
+{"type":"span","name":"POST /api/tasks","traceId":"b75adeb571e079223c59b5f5f0f7357a","spanId":"ba5d3406579a4e20","durationMs":43.038,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"b75adeb571e079223c59b5f5f0f7357a","spanId":"451e171346e9f7e6","parentSpanId":"ba5d3406579a4e20","durationMs":42.817,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.058Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0004,"traceId":"4a3d93a91419833213b0c09b4f1fc691"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"4a3d93a91419833213b0c09b4f1fc691","spanId":"59fa66b4c761e9b0","durationMs":0.959,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"4a3d93a91419833213b0c09b4f1fc691","spanId":"2fecfae65eab867c","parentSpanId":"59fa66b4c761e9b0","durationMs":0.619,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.059Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"a8d714420c8d0706fae1d8bd3f46a592"}
+{"type":"span","name":"GET /","traceId":"a8d714420c8d0706fae1d8bd3f46a592","spanId":"ae80a7bf27419bae","durationMs":0.604,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.073Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"e8a2743bbd911da3e439d562ad8227e8"}
+{"type":"span","name":"GET","traceId":"e8a2743bbd911da3e439d562ad8227e8","spanId":"71d86f6884bf3b94","durationMs":0.58,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.076Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0021,"traceId":"ad4d1f3a1275d9b6a5b8da35a928843d"}
+{"type":"span","name":"GET /","traceId":"ad4d1f3a1275d9b6a5b8da35a928843d","spanId":"540bd83b645ef53b","durationMs":2.681,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.081Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.002,"traceId":"cb0772c051b7b56c90fc806aa05eecb9"}
+{"type":"span","name":"GET","traceId":"cb0772c051b7b56c90fc806aa05eecb9","spanId":"87cb0d162cda2804","durationMs":2.374,"statusCode":404}
+{"type":"span","name":"GET /health","traceId":"61481ce10e5616e3d15cb97cb9fd22cd","spanId":"0f4b847f1ecd4f63","durationMs":0.684,"route":"/health","statusCode":200}
+{"type":"span","name":"request handler","traceId":"61481ce10e5616e3d15cb97cb9fd22cd","spanId":"53351e7700c5cbd4","parentSpanId":"0f4b847f1ecd4f63","durationMs":0.617,"route":"/health"}
+{"timestamp":"2026-12-19T21:44:46.087Z","level":"info","message":"request","method":"GET","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0006,"traceId":"ee7f316a2ff95fcaa7b088cc1268ef34"}
+{"type":"span","name":"GET /api/tasks/:id","traceId":"ee7f316a2ff95fcaa7b088cc1268ef34","spanId":"7fc76058248d22b7","durationMs":1.049,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"ee7f316a2ff95fcaa7b088cc1268ef34","spanId":"965b1e4792e55c2d","parentSpanId":"7fc76058248d22b7","durationMs":0.882,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.088Z","level":"info","message":"request","method":"GET","route":"/api/tasks","statusCode":200,"durationSeconds":0.0006,"traceId":"0e5997fbd888adaeccbb76349ae5391d"}
+{"type":"span","name":"GET /api/tasks","traceId":"0e5997fbd888adaeccbb76349ae5391d","spanId":"f220a3ed01c2b0c2","durationMs":1.044,"route":"/api/tasks","statusCode":200}
+{"type":"span","name":"request handler","traceId":"0e5997fbd888adaeccbb76349ae5391d","spanId":"00ee84ad3ba28543","parentSpanId":"f220a3ed01c2b0c2","durationMs":1.007,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.149Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0009,"traceId":"98c772c4ab61d9c4f1cbbf84b30bafd3"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"98c772c4ab61d9c4f1cbbf84b30bafd3","spanId":"2b41c820d1c11b82","durationMs":6.275,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"98c772c4ab61d9c4f1cbbf84b30bafd3","spanId":"99ae6bb61104a677","parentSpanId":"2b41c820d1c11b82","durationMs":1.709,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.151Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0009,"traceId":"eca7d3cd3f5f7a11ba07d4d3884a7e1a"}
+{"type":"span","name":"GET /","traceId":"eca7d3cd3f5f7a11ba07d4d3884a7e1a","spanId":"d104d4b3db111e36","durationMs":1.294,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.158Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0064,"traceId":"eb52ebf95cdac2c8fcfbce96498785d3"}
+{"type":"span","name":"POST /api/tasks","traceId":"eb52ebf95cdac2c8fcfbce96498785d3","spanId":"c469c9ecd382353f","durationMs":7.037,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"eb52ebf95cdac2c8fcfbce96498785d3","spanId":"cf82bef5c02ddc8c","parentSpanId":"c469c9ecd382353f","durationMs":1.017,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.195Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0007,"traceId":"73adb7c87f53e524b180a17ab53948f7"}
+{"type":"span","name":"GET","traceId":"73adb7c87f53e524b180a17ab53948f7","spanId":"0914b20d9eaa28af","durationMs":1.356,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.225Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0007,"traceId":"8553d05907524182670f3bcaf1169722"}
+{"type":"span","name":"GET /","traceId":"8553d05907524182670f3bcaf1169722","spanId":"eaa163dc436b7c39","durationMs":1.429,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.227Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0007,"traceId":"387bcf56b97656761e0c2bbc7e9de869"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"387bcf56b97656761e0c2bbc7e9de869","spanId":"2955757eba3532c4","durationMs":1.517,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"387bcf56b97656761e0c2bbc7e9de869","spanId":"9a2d23f5f1448c2b","parentSpanId":"2955757eba3532c4","durationMs":1.326,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.230Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0013,"traceId":"e399218138818ac804910bbf075b1676"}
+{"type":"span","name":"POST /api/tasks","traceId":"e399218138818ac804910bbf075b1676","spanId":"9c6fbbeebf02ffa4","durationMs":2.242,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"e399218138818ac804910bbf075b1676","spanId":"e7adb1c8efa97a1e","parentSpanId":"9c6fbbeebf02ffa4","durationMs":1.953,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.244Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0016,"traceId":"d99fa799be7557a13e8ee0b2e1f7dcc2"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"d99fa799be7557a13e8ee0b2e1f7dcc2","spanId":"a25e9b54b7670bf5","durationMs":2.703,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"d99fa799be7557a13e8ee0b2e1f7dcc2","spanId":"10211d9e6ada9336","parentSpanId":"a25e9b54b7670bf5","durationMs":1.881,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.246Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"dd862b00182b59728e6b02974a53d5b8"}
+{"type":"span","name":"POST /api/tasks","traceId":"dd862b00182b59728e6b02974a53d5b8","spanId":"2120f6b77cf3ec6e","durationMs":2.992,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"dd862b00182b59728e6b02974a53d5b8","spanId":"967f90a4c834f228","parentSpanId":"2120f6b77cf3ec6e","durationMs":2.707,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.251Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"17a1476e358a222062cb4c81ede06b75"}
+{"type":"span","name":"POST /api/tasks","traceId":"17a1476e358a222062cb4c81ede06b75","spanId":"92bf8999321a4ed1","durationMs":0.942,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"17a1476e358a222062cb4c81ede06b75","spanId":"01d8ad1d03771bde","parentSpanId":"92bf8999321a4ed1","durationMs":0.912,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.258Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0011,"traceId":"dc96ea4a6520c7983c20150bc1560d30"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"dc96ea4a6520c7983c20150bc1560d30","spanId":"8c7d971d75af6bf5","durationMs":2.771,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"dc96ea4a6520c7983c20150bc1560d30","spanId":"f1609c1847eb50ef","parentSpanId":"8c7d971d75af6bf5","durationMs":2.727,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.265Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0006,"traceId":"5c562a70d7759eacd86606a6e02c93de"}
+{"type":"span","name":"GET","traceId":"5c562a70d7759eacd86606a6e02c93de","spanId":"b93d761fdd326247","durationMs":0.941,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.292Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0013,"traceId":"e6b42433d88590371b9b244bb63e30ea"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"e6b42433d88590371b9b244bb63e30ea","spanId":"daa3b9c525cda63e","durationMs":1.997,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"e6b42433d88590371b9b244bb63e30ea","spanId":"741479b32ec82dd9","parentSpanId":"daa3b9c525cda63e","durationMs":1.459,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.293Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0004,"traceId":"07e7c6ba216a9f56c9ad87de6c23b109"}
+{"type":"span","name":"GET /","traceId":"07e7c6ba216a9f56c9ad87de6c23b109","spanId":"d71d011b8de14ae8","durationMs":0.683,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.294Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"5ed3a51618679a81f7631b63731a6538"}
+{"type":"span","name":"POST /api/tasks","traceId":"5ed3a51618679a81f7631b63731a6538","spanId":"d3f35a3006547311","durationMs":0.868,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"5ed3a51618679a81f7631b63731a6538","spanId":"f5defae31915773f","parentSpanId":"d3f35a3006547311","durationMs":0.509,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.298Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0005,"traceId":"a4c2fa7199ea5d3556294ad6f61a9673"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"a4c2fa7199ea5d3556294ad6f61a9673","spanId":"3bb6d7aea7c29f0a","durationMs":0.931,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"a4c2fa7199ea5d3556294ad6f61a9673","spanId":"1b8c2b775e657d67","parentSpanId":"3bb6d7aea7c29f0a","durationMs":0.509,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.300Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0008,"traceId":"156505967ba6b1033429bab5bd9119e4"}
+{"type":"span","name":"POST /api/tasks","traceId":"156505967ba6b1033429bab5bd9119e4","spanId":"313b76e9ef60ed00","durationMs":1.344,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"156505967ba6b1033429bab5bd9119e4","spanId":"fa8fe0e60d7f3894","parentSpanId":"313b76e9ef60ed00","durationMs":1.167,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.304Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0006,"traceId":"3b5b3307089f6d69b8aa2516653f97aa"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"3b5b3307089f6d69b8aa2516653f97aa","spanId":"3ff203908740736b","durationMs":1.201,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"3b5b3307089f6d69b8aa2516653f97aa","spanId":"c133503905561d42","parentSpanId":"3ff203908740736b","durationMs":0.901,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.306Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"7c9fdf0e8a7849cdf37cf80b327b0e96"}
+{"type":"span","name":"GET","traceId":"7c9fdf0e8a7849cdf37cf80b327b0e96","spanId":"ebf13a5f106437fd","durationMs":0.843,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.308Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"696e1674e0b1ad2701b5731074cba52b"}
+{"type":"span","name":"POST /api/tasks","traceId":"696e1674e0b1ad2701b5731074cba52b","spanId":"493765101a6706c2","durationMs":1.04,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"696e1674e0b1ad2701b5731074cba52b","spanId":"cfb03975fc87ec8f","parentSpanId":"493765101a6706c2","durationMs":0.798,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.311Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0005,"traceId":"7eb893ea248ca31180b5ddb50c964d51"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"7eb893ea248ca31180b5ddb50c964d51","spanId":"596f5ed4d2be1aee","durationMs":1.117,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"7eb893ea248ca31180b5ddb50c964d51","spanId":"3a07036cf3dd1f8a","parentSpanId":"596f5ed4d2be1aee","durationMs":0.951,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.315Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0004,"traceId":"c019426ee9598544ac2cdd0a1526aca0"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"c019426ee9598544ac2cdd0a1526aca0","spanId":"7c0dc96b8b5d5609","durationMs":1.15,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"c019426ee9598544ac2cdd0a1526aca0","spanId":"c0df6af31b9ff79c","parentSpanId":"7c0dc96b8b5d5609","durationMs":0.953,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.319Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0017,"traceId":"0e32cdf38c7260a4c8cde49510cc2aa8"}
+{"type":"span","name":"POST /api/tasks","traceId":"0e32cdf38c7260a4c8cde49510cc2aa8","spanId":"9411e09e542b1fb7","durationMs":2.291,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"0e32cdf38c7260a4c8cde49510cc2aa8","spanId":"572fad1e028fc68a","parentSpanId":"9411e09e542b1fb7","durationMs":2.089,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.321Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0005,"traceId":"7fb7f1d8ce04bd84690519b123187708"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"7fb7f1d8ce04bd84690519b123187708","spanId":"e063856b73d94f22","durationMs":0.823,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"7fb7f1d8ce04bd84690519b123187708","spanId":"d2d72731b3951a84","parentSpanId":"e063856b73d94f22","durationMs":0.557,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.322Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"cdf8a4e88796719db19ad1f7b5da7307"}
+{"type":"span","name":"POST /api/tasks","traceId":"cdf8a4e88796719db19ad1f7b5da7307","spanId":"3d493eb884f21214","durationMs":0.887,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"cdf8a4e88796719db19ad1f7b5da7307","spanId":"0f2bb8161797ab5a","parentSpanId":"3d493eb884f21214","durationMs":0.512,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.328Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0004,"traceId":"4e12998e9b5e3ed2c9fcf43984c0fdac"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"4e12998e9b5e3ed2c9fcf43984c0fdac","spanId":"356c0a5bbc28453d","durationMs":1.034,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"4e12998e9b5e3ed2c9fcf43984c0fdac","spanId":"b2265dfeb364df0b","parentSpanId":"356c0a5bbc28453d","durationMs":0.771,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.329Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0003,"traceId":"827e9272c7551a9fecc2c953f641b5bb"}
+{"type":"span","name":"POST /api/tasks","traceId":"827e9272c7551a9fecc2c953f641b5bb","spanId":"b1e991610ad1ca10","durationMs":1.071,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"827e9272c7551a9fecc2c953f641b5bb","spanId":"4f3b32abdf23e2cc","parentSpanId":"b1e991610ad1ca10","durationMs":0.973,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.334Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"8d63394404af1b34c46a6a9b78bf0370"}
+{"type":"span","name":"POST /api/tasks","traceId":"8d63394404af1b34c46a6a9b78bf0370","spanId":"3cc1495913dd01e0","durationMs":1.022,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"8d63394404af1b34c46a6a9b78bf0370","spanId":"e59a2eb225ba7771","parentSpanId":"3cc1495913dd01e0","durationMs":0.828,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.341Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.001,"traceId":"5311c4611eacbd69c77569150b7bdfa5"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"5311c4611eacbd69c77569150b7bdfa5","spanId":"9a9f0cb5f968b88c","durationMs":3.043,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"5311c4611eacbd69c77569150b7bdfa5","spanId":"20ec97d95f5a80e9","parentSpanId":"9a9f0cb5f968b88c","durationMs":2.677,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.344Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"bb1df34e0b43685bdf4808de7036ab48"}
+{"type":"span","name":"GET /","traceId":"bb1df34e0b43685bdf4808de7036ab48","spanId":"81c85dfc9d83ce86","durationMs":0.879,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.345Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0003,"traceId":"969105eb5d394802eaa2418aaff10313"}
+{"type":"span","name":"POST /api/tasks","traceId":"969105eb5d394802eaa2418aaff10313","spanId":"a9dd860dcae50426","durationMs":12.238,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"969105eb5d394802eaa2418aaff10313","spanId":"b27229eec4acf1b2","parentSpanId":"a9dd860dcae50426","durationMs":12.058,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.358Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0004,"traceId":"5804c606d402d0b1b32c307ed4599b66"}
+{"type":"span","name":"GET","traceId":"5804c606d402d0b1b32c307ed4599b66","spanId":"8f87e1f2d4ff633f","durationMs":1.084,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.376Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"499256489b12477e2ee121f8f798ce84"}
+{"type":"span","name":"POST /api/tasks","traceId":"499256489b12477e2ee121f8f798ce84","spanId":"006ae6ce6d8bd173","durationMs":16.664,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"499256489b12477e2ee121f8f798ce84","spanId":"c5890e391ea7a659","parentSpanId":"006ae6ce6d8bd173","durationMs":0.919,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.380Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":400,"durationSeconds":0.0004,"traceId":"4a71cfa69bbdc414c0a0b82286a6d3bb"}
+{"type":"span","name":"POST /api/tasks","traceId":"4a71cfa69bbdc414c0a0b82286a6d3bb","spanId":"42c67f33dbf0af0f","durationMs":1.092,"route":"/api/tasks","statusCode":400}
+{"type":"span","name":"request handler","traceId":"4a71cfa69bbdc414c0a0b82286a6d3bb","spanId":"f5982567a4813baf","parentSpanId":"42c67f33dbf0af0f","durationMs":0.812,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.387Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"c74b6d2a90ac99c20fd098b0b2efd05b"}
+{"type":"span","name":"POST /api/tasks","traceId":"c74b6d2a90ac99c20fd098b0b2efd05b","spanId":"e48e936bb6f8f5ed","durationMs":0.902,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"c74b6d2a90ac99c20fd098b0b2efd05b","spanId":"1639e3569f976e76","parentSpanId":"e48e936bb6f8f5ed","durationMs":0.583,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.391Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0005,"traceId":"d948cea37a180f42c82548d61485794d"}
+{"type":"span","name":"POST /api/tasks","traceId":"d948cea37a180f42c82548d61485794d","spanId":"8aa82a060242d42e","durationMs":1.05,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"d948cea37a180f42c82548d61485794d","spanId":"c7bb7c36cf98b239","parentSpanId":"8aa82a060242d42e","durationMs":0.709,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.394Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"20aa701e4448c0a671dcda2ae820ffbb"}
+{"type":"span","name":"POST /api/tasks","traceId":"20aa701e4448c0a671dcda2ae820ffbb","spanId":"182b6a2037d0d1c0","durationMs":0.838,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"20aa701e4448c0a671dcda2ae820ffbb","spanId":"e41244fbc9f1bf8b","parentSpanId":"182b6a2037d0d1c0","durationMs":0.55,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.397Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0003,"traceId":"13ddabef9480596e760a9be2c333f843"}
+{"type":"span","name":"POST /api/tasks","traceId":"13ddabef9480596e760a9be2c333f843","spanId":"d460d9f3306ba45b","durationMs":0.665,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"13ddabef9480596e760a9be2c333f843","spanId":"b9a124194f085c6b","parentSpanId":"d460d9f3306ba45b","durationMs":0.448,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.404Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0011,"traceId":"f400a9cf0d96df9227a7e5bcd06fadf4"}
+{"type":"span","name":"GET","traceId":"f400a9cf0d96df9227a7e5bcd06fadf4","spanId":"230965ab3098cab9","durationMs":1.587,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.410Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0004,"traceId":"85d497e6ae6c87b9ef476789b85695f2"}
+{"type":"span","name":"GET","traceId":"85d497e6ae6c87b9ef476789b85695f2","spanId":"81e85d49f77f5507","durationMs":0.661,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.411Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"d1b859277f5faa26b529fc37292f27c6"}
+{"type":"span","name":"GET /","traceId":"d1b859277f5faa26b529fc37292f27c6","spanId":"ff8e8b51bdc9b7f4","durationMs":1.99,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.415Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"dbbd68b60d04d004b0ece6cc778dc794"}
+{"type":"span","name":"GET","traceId":"dbbd68b60d04d004b0ece6cc778dc794","spanId":"54028390d4ec3d53","durationMs":0.616,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.422Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0005,"traceId":"2ca1a1f2ecb2f24fba97aef5b04a21cc"}
+{"type":"span","name":"GET /","traceId":"2ca1a1f2ecb2f24fba97aef5b04a21cc","spanId":"323e5deae7f36944","durationMs":1.576,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.458Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0005,"traceId":"58f7352f1d1fa4b228a266daeb4331bd"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"58f7352f1d1fa4b228a266daeb4331bd","spanId":"d3c21bb21ca36cfe","durationMs":1.421,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"58f7352f1d1fa4b228a266daeb4331bd","spanId":"7056c767a5b1287d","parentSpanId":"d3c21bb21ca36cfe","durationMs":1.018,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.473Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0009,"traceId":"4268d12edad611263ab03b441384cfe7"}
+{"type":"span","name":"POST /api/tasks","traceId":"4268d12edad611263ab03b441384cfe7","spanId":"ded572160be416e1","durationMs":14.706,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"4268d12edad611263ab03b441384cfe7","spanId":"2e43140e1330865d","parentSpanId":"ded572160be416e1","durationMs":1.193,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.474Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"d6ba75432c6bafa9a64e48b9d2c298b1"}
+{"type":"span","name":"GET","traceId":"d6ba75432c6bafa9a64e48b9d2c298b1","spanId":"594790c82e6cb0c8","durationMs":0.963,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.478Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0013,"traceId":"3ea4723ece7be500073bebef25000bd8"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"3ea4723ece7be500073bebef25000bd8","spanId":"513fb24b70fbbbe6","durationMs":1.934,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"3ea4723ece7be500073bebef25000bd8","spanId":"fda99dbf063a87bd","parentSpanId":"513fb24b70fbbbe6","durationMs":5.125,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.484Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"78a7145c61e835f7c570e9b82ccf2710"}
+{"type":"span","name":"POST /api/tasks","traceId":"78a7145c61e835f7c570e9b82ccf2710","spanId":"b452d49fe29850a1","durationMs":1.145,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"78a7145c61e835f7c570e9b82ccf2710","spanId":"e62e2c1f5eed8528","parentSpanId":"b452d49fe29850a1","durationMs":1.057,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.487Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0005,"traceId":"aa3f87c73baeae25bb433655705d6fe1"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"aa3f87c73baeae25bb433655705d6fe1","spanId":"e342a8b7ccc1cce2","durationMs":2.615,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"aa3f87c73baeae25bb433655705d6fe1","spanId":"834278907dda651d","parentSpanId":"e342a8b7ccc1cce2","durationMs":0.926,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.491Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0007,"traceId":"2e01827ea16268554babbf898bed4cc2"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"2e01827ea16268554babbf898bed4cc2","spanId":"b4f75694a5884ed9","durationMs":1.353,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"2e01827ea16268554babbf898bed4cc2","spanId":"cdb6d41b9b96b9bb","parentSpanId":"b4f75694a5884ed9","durationMs":0.927,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.494Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.002,"traceId":"ba01a25ac137ae574d1e8c6c95e1c233"}
+{"type":"span","name":"POST /api/tasks","traceId":"ba01a25ac137ae574d1e8c6c95e1c233","spanId":"c7ce712350a17c19","durationMs":2.552,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"ba01a25ac137ae574d1e8c6c95e1c233","spanId":"be8c00cc30214a36","parentSpanId":"c7ce712350a17c19","durationMs":2.376,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.499Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0018,"traceId":"36121674b7f06f456617dfcfe2312067"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"36121674b7f06f456617dfcfe2312067","spanId":"2f37334323474e78","durationMs":2.36,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"36121674b7f06f456617dfcfe2312067","spanId":"23f0a74f315321e1","parentSpanId":"2f37334323474e78","durationMs":2.146,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.502Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0013,"traceId":"cd9a6fd9b172577a09c438eab8e33e00"}
+{"type":"span","name":"POST /api/tasks","traceId":"cd9a6fd9b172577a09c438eab8e33e00","spanId":"e0e40be4c1e77820","durationMs":1.953,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"cd9a6fd9b172577a09c438eab8e33e00","spanId":"7a78df96f413266d","parentSpanId":"e0e40be4c1e77820","durationMs":1.586,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.573Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0665,"traceId":"201dd2e599646f41bbf4f805734420a3"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"201dd2e599646f41bbf4f805734420a3","spanId":"4b7fc18a19dcc94d","durationMs":67.092,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"201dd2e599646f41bbf4f805734420a3","spanId":"29757fc317c7249b","parentSpanId":"4b7fc18a19dcc94d","durationMs":66.765,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.575Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0006,"traceId":"9d199fb6bbce4ece86e7b34082b4df7f"}
+{"type":"span","name":"POST /api/tasks","traceId":"9d199fb6bbce4ece86e7b34082b4df7f","spanId":"0784347241cecaa3","durationMs":1.534,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"9d199fb6bbce4ece86e7b34082b4df7f","spanId":"bc7575705ebdacc0","parentSpanId":"0784347241cecaa3","durationMs":0.909,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.577Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0007,"traceId":"42c64dd4a8bf700e761f89381647bb91"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"42c64dd4a8bf700e761f89381647bb91","spanId":"45a3ef4eed0269ec","durationMs":1.156,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"42c64dd4a8bf700e761f89381647bb91","spanId":"8440b9c88b3b5432","parentSpanId":"45a3ef4eed0269ec","durationMs":0.858,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.658Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"496189415f9a3497740b60c5ee1b158b"}
+{"type":"span","name":"POST /api/tasks","traceId":"496189415f9a3497740b60c5ee1b158b","spanId":"d078bdbef517dd5c","durationMs":0.908,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"496189415f9a3497740b60c5ee1b158b","spanId":"6b2387e2bf343074","parentSpanId":"d078bdbef517dd5c","durationMs":0.491,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.672Z","level":"info","message":"request","method":"PUT","route":"/api/tasks/:id","statusCode":404,"durationSeconds":0.0142,"traceId":"fd778c54091c95c177053b0677c91a13"}
+{"type":"span","name":"PUT /api/tasks/:id","traceId":"fd778c54091c95c177053b0677c91a13","spanId":"c3b4a82f14ce6cd0","durationMs":14.63,"route":"/api/tasks/:id","statusCode":404}
+{"type":"span","name":"request handler","traceId":"fd778c54091c95c177053b0677c91a13","spanId":"75f14aea61d866c7","parentSpanId":"c3b4a82f14ce6cd0","durationMs":14.331,"route":"/api/tasks/:id"}
+{"timestamp":"2026-12-19T21:44:46.676Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"c9f4db95131c958e407aab35342142ce"}
+{"type":"span","name":"POST /api/tasks","traceId":"c9f4db95131c958e407aab35342142ce","spanId":"1ed9be151d862ac5","durationMs":0.775,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"c9f4db95131c958e407aab35342142ce","spanId":"185b10d8eaccfb8d","parentSpanId":"1ed9be151d862ac5","durationMs":0.581,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.681Z","level":"info","message":"request","method":"POST","route":"/api/tasks","statusCode":201,"durationSeconds":0.0004,"traceId":"d829c4cd1d373be17a7c397e23381688"}
+{"type":"span","name":"POST /api/tasks","traceId":"d829c4cd1d373be17a7c397e23381688","spanId":"8b5e38f335a784a8","durationMs":1.125,"route":"/api/tasks","statusCode":201}
+{"type":"span","name":"request handler","traceId":"d829c4cd1d373be17a7c397e23381688","spanId":"b908d5c0ae48ba68","parentSpanId":"8b5e38f335a784a8","durationMs":0.789,"route":"/api/tasks"}
+{"timestamp":"2026-12-19T21:44:46.688Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0009,"traceId":"86db4a008e2e182427aa865e82b87856"}
+{"type":"span","name":"GET /","traceId":"86db4a008e2e182427aa865e82b87856","spanId":"9c6b19161ad28251","durationMs":1.164,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.693Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"2f0c862bfeca3bbc6f7e5f7d2ed8c77e"}
+{"type":"span","name":"GET","traceId":"2f0c862bfeca3bbc6f7e5f7d2ed8c77e","spanId":"3532a9200fb9c770","durationMs":0.523,"statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.703Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0006,"traceId":"bcb9c006ee1efaf5266eb2e9327bfbf4"}
+{"type":"span","name":"GET /","traceId":"bcb9c006ee1efaf5266eb2e9327bfbf4","spanId":"97da77ac28129b22","durationMs":1.15,"route":"/","statusCode":404}
+{"timestamp":"2026-12-19T21:44:46.713Z","level":"info","message":"request","method":"GET","route":"unmatched","statusCode":404,"durationSeconds":0.0003,"traceId":"d54ae45e16ce247b40e89d060df118b7"}
+{"type":"span","name":"GET","traceId":"d54ae45e16ce247b40e89d060df118b7","spanId":"04414c20fe44af90","durationMs":0.586,"statusCode":404}
+{"timestamp":"2026-12-19T21:43:54.926Z","level":"info","message":"Task API running on http://localhost:3000"}
