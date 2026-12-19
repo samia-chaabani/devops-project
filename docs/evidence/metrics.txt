@@ -1,0 +1,373 @@
+# HELP process_cpu_user_seconds_total Total user CPU time spent in seconds.
+# TYPE process_cpu_user_seconds_total counter
+process_cpu_user_seconds_total 0.839054
+
+# HELP process_cpu_system_seconds_total Total system CPU time spent in seconds.
+# TYPE process_cpu_system_seconds_total counter
+process_cpu_system_seconds_total 0.178198
+
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 1.017252
+
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1797716633
+
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 86269952
+
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 782454784
+
+# HELP process_heap_bytes Process heap size in bytes.
+# TYPE process_heap_bytes gauge
+process_heap_bytes 129105920
+
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 27
+
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 2147483584
+
+# HELP nodejs_eventloop_lag_seconds Lag of event loop in seconds.
+# TYPE nodejs_eventloop_lag_seconds gauge
+nodejs_eventloop_lag_seconds 0
+
+# HELP nodejs_eventloop_lag_min_seconds The minimum recorded event loop delay.
+# TYPE nodejs_eventloop_lag_min_seconds gauge
+nodejs_eventloop_lag_min_seconds 0.008163328
+
+# HELP nodejs_eventloop_lag_max_seconds The maximum recorded event loop delay.
+# TYPE nodejs_eventloop_lag_max_seconds gauge
+nodejs_eventloop_lag_max_seconds 0.100466687
+
+# HELP nodejs_eventloop_lag_mean_seconds The mean of the recorded event loop delays.
+# TYPE nodejs_eventloop_lag_mean_seconds gauge
+nodejs_eventloop_lag_mean_seconds 0.01035844362600712
+
+# HELP nodejs_eventloop_lag_stddev_seconds The standard deviation of the recorded event loop delays.
+# TYPE nodejs_eventloop_lag_stddev_seconds gauge
+nodejs_eventloop_lag_stddev_seconds 0.0033695707719911252
+
+# HELP nodejs_eventloop_lag_p50_seconds The 50th percentile of the recorded event loop delays.
+# TYPE nodejs_eventloop_lag_p50_seconds gauge
+nodejs_eventloop_lag_p50_seconds 0.010084351
+
+# HELP nodejs_eventloop_lag_p90_seconds The 90th percentile of the recorded event loop delays.
+# TYPE nodejs_eventloop_lag_p90_seconds gauge
+nodejs_eventloop_lag_p90_seconds 0.010297343
+
+# HELP nodejs_eventloop_lag_p99_seconds The 99th percentile of the recorded event loop delays.
+# TYPE nodejs_eventloop_lag_p99_seconds gauge
+nodejs_eventloop_lag_p99_seconds 0.012287999
+
+# HELP nodejs_eventloop_utilization_summary Ratio of time the event loop is not idling in the event provider to the total time the event loop is running.
+# TYPE nodejs_eventloop_utilization_summary summary
+nodejs_eventloop_utilization_summary{quantile="0.01"} 0.0009318393552413842
+nodejs_eventloop_utilization_summary{quantile="0.05"} 0.001014830898612489
+nodejs_eventloop_utilization_summary{quantile="0.5"} 0.0020512676666860686
+nodejs_eventloop_utilization_summary{quantile="0.9"} 0.004195783174510694
+nodejs_eventloop_utilization_summary{quantile="0.95"} 0.027731881134335914
+nodejs_eventloop_utilization_summary{quantile="0.99"} 0.8667206348168915
+nodejs_eventloop_utilization_summary{quantile="0.999"} 1
+nodejs_eventloop_utilization_summary_sum 22.857292485024086
+nodejs_eventloop_utilization_summary_count 552
+
+# HELP nodejs_eventloop_utilization_histogram Ratio of time the event loop is not idling in the event provider to the total time the event loop is running.
+# TYPE nodejs_eventloop_utilization_histogram histogram
+nodejs_eventloop_utilization_histogram_bucket{le="0.01"} 496
+nodejs_eventloop_utilization_histogram_bucket{le="0.05"} 518
+nodejs_eventloop_utilization_histogram_bucket{le="0.1"} 522
+nodejs_eventloop_utilization_histogram_bucket{le="0.25"} 526
+nodejs_eventloop_utilization_histogram_bucket{le="0.5"} 529
+nodejs_eventloop_utilization_histogram_bucket{le="0.6"} 529
+nodejs_eventloop_utilization_histogram_bucket{le="0.7"} 532
+nodejs_eventloop_utilization_histogram_bucket{le="0.75"} 534
+nodejs_eventloop_utilization_histogram_bucket{le="0.8"} 538
+nodejs_eventloop_utilization_histogram_bucket{le="0.9"} 545
+nodejs_eventloop_utilization_histogram_bucket{le="0.95"} 547
+nodejs_eventloop_utilization_histogram_bucket{le="0.99"} 550
+nodejs_eventloop_utilization_histogram_bucket{le="1"} 552
+nodejs_eventloop_utilization_histogram_bucket{le="+Inf"} 552
+nodejs_eventloop_utilization_histogram_sum 22.857292485024086
+nodejs_eventloop_utilization_histogram_count 552
+
+# HELP nodejs_active_resources Number of active resources that are currently keeping the event loop alive, grouped by async resource type.
+# TYPE nodejs_active_resources gauge
+nodejs_active_resources{type="PipeWrap"} 2
+nodejs_active_resources{type="TCPServerWrap"} 1
+nodejs_active_resources{type="TCPSocketWrap"} 5
+nodejs_active_resources{type="Immediate"} 1
+
+# HELP nodejs_active_resources_total Total number of active resources.
+# TYPE nodejs_active_resources_total gauge
+nodejs_active_resources_total 9
+
+# HELP nodejs_active_handles Number of active libuv handles grouped by handle type. Every handle type is C++ class name.
+# TYPE nodejs_active_handles gauge
+nodejs_active_handles{type="Socket"} 7
+nodejs_active_handles{type="Server"} 1
+
+# HELP nodejs_active_handles_total Total number of active handles.
+# TYPE nodejs_active_handles_total gauge
+nodejs_active_handles_total 8
+
+# HELP nodejs_active_requests Number of active libuv requests grouped by request type. Every request type is C++ class name.
+# TYPE nodejs_active_requests gauge
+
+# HELP nodejs_active_requests_total Total number of active requests.
+# TYPE nodejs_active_requests_total gauge
+nodejs_active_requests_total 0
+
+# HELP nodejs_heap_size_total_bytes Process heap size from Node.js in bytes.
+# TYPE nodejs_heap_size_total_bytes gauge
+nodejs_heap_size_total_bytes 23060480
+
+# HELP nodejs_heap_size_used_bytes Process heap size used from Node.js in bytes.
+# TYPE nodejs_heap_size_used_bytes gauge
+nodejs_heap_size_used_bytes 14355264
+
+# HELP nodejs_external_memory_bytes Node.js external memory size in bytes.
+# TYPE nodejs_external_memory_bytes gauge
+nodejs_external_memory_bytes 2363099
+
+# HELP nodejs_heap_space_size_total_bytes Process heap space size total from Node.js in bytes.
+# TYPE nodejs_heap_space_size_total_bytes gauge
+nodejs_heap_space_size_total_bytes{space="read_only"} 0
+nodejs_heap_space_size_total_bytes{space="new"} 2097152
+nodejs_heap_space_size_total_bytes{space="old"} 17350656
+nodejs_heap_space_size_total_bytes{space="code"} 1310720
+nodejs_heap_space_size_total_bytes{space="shared"} 0
+nodejs_heap_space_size_total_bytes{space="trusted"} 2146304
+nodejs_heap_space_size_total_bytes{space="new_large_object"} 0
+nodejs_heap_space_size_total_bytes{space="large_object"} 155648
+nodejs_heap_space_size_total_bytes{space="code_large_object"} 0
+nodejs_heap_space_size_total_bytes{space="shared_large_object"} 0
+nodejs_heap_space_size_total_bytes{space="trusted_large_object"} 0
+
+# HELP nodejs_heap_space_size_used_bytes Process heap space size used from Node.js in bytes.
+# TYPE nodejs_heap_space_size_used_bytes gauge
+nodejs_heap_space_size_used_bytes{space="read_only"} 0
+nodejs_heap_space_size_used_bytes{space="new"} 664000
+nodejs_heap_space_size_used_bytes{space="old"} 10565816
+nodejs_heap_space_size_used_bytes{space="code"} 1125504
+nodejs_heap_space_size_used_bytes{space="shared"} 0
+nodejs_heap_space_size_used_bytes{space="trusted"} 1869624
+nodejs_heap_space_size_used_bytes{space="new_large_object"} 0
+nodejs_heap_space_size_used_bytes{space="large_object"} 149376
+nodejs_heap_space_size_used_bytes{space="code_large_object"} 0
+nodejs_heap_space_size_used_bytes{space="shared_large_object"} 0
+nodejs_heap_space_size_used_bytes{space="trusted_large_object"} 0
+
+# HELP nodejs_heap_space_size_available_bytes Process heap space size available from Node.js in bytes.
+# TYPE nodejs_heap_space_size_available_bytes gauge
+nodejs_heap_space_size_available_bytes{space="read_only"} 0
+nodejs_heap_space_size_available_bytes{space="new"} 366912
+nodejs_heap_space_size_available_bytes{space="old"} 6466112
+nodejs_heap_space_size_available_bytes{space="code"} 103136
+nodejs_heap_space_size_available_bytes{space="shared"} 0
+nodejs_heap_space_size_available_bytes{space="trusted"} 236912
+nodejs_heap_space_size_available_bytes{space="new_large_object"} 1048576
+nodejs_heap_space_size_available_bytes{space="large_object"} 0
+nodejs_heap_space_size_available_bytes{space="code_large_object"} 0
+nodejs_heap_space_size_available_bytes{space="shared_large_object"} 0
+nodejs_heap_space_size_available_bytes{space="trusted_large_object"} 0
+
+# HELP nodejs_version_info Node.js version info.
+# TYPE nodejs_version_info gauge
+nodejs_version_info{version="v22.24.0",major="22",minor="24",patch="0"} 1
+
+# HELP nodejs_gc_duration_seconds Garbage collection duration by kind, one of major, minor, incremental or weakcb.
+# TYPE nodejs_gc_duration_seconds histogram
+nodejs_gc_duration_seconds_bucket{le="0.001",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="0.01",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="0.1",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="1",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="2",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="5",kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="+Inf",kind="incremental"} 4
+nodejs_gc_duration_seconds_sum{kind="incremental"} 0.0016391249999869613
+nodejs_gc_duration_seconds_count{kind="incremental"} 4
+nodejs_gc_duration_seconds_bucket{le="0.001",kind="major"} 0
+nodejs_gc_duration_seconds_bucket{le="0.01",kind="major"} 3
+nodejs_gc_duration_seconds_bucket{le="0.1",kind="major"} 4
+nodejs_gc_duration_seconds_bucket{le="1",kind="major"} 4
+nodejs_gc_duration_seconds_bucket{le="2",kind="major"} 4
+nodejs_gc_duration_seconds_bucket{le="5",kind="major"} 4
+nodejs_gc_duration_seconds_bucket{le="+Inf",kind="major"} 4
+nodejs_gc_duration_seconds_sum{kind="major"} 0.09794769699999596
+nodejs_gc_duration_seconds_count{kind="major"} 4
+nodejs_gc_duration_seconds_bucket{le="0.001",kind="minor"} 11
+nodejs_gc_duration_seconds_bucket{le="0.01",kind="minor"} 35
+nodejs_gc_duration_seconds_bucket{le="0.1",kind="minor"} 38
+nodejs_gc_duration_seconds_bucket{le="1",kind="minor"} 38
+nodejs_gc_duration_seconds_bucket{le="2",kind="minor"} 38
+nodejs_gc_duration_seconds_bucket{le="5",kind="minor"} 38
+nodejs_gc_duration_seconds_bucket{le="+Inf",kind="minor"} 38
+nodejs_gc_duration_seconds_sum{kind="minor"} 0.08433621300017692
+nodejs_gc_duration_seconds_count{kind="minor"} 38
+
+# HELP http_requests_total Total number of HTTP requests
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/health",status_code="200"} 18
+http_requests_total{method="GET",route="/api/tasks",status_code="200"} 2
+http_requests_total{method="POST",route="/api/tasks",status_code="201"} 128
+http_requests_total{method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_requests_total{method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_requests_total{method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_requests_total{method="GET",route="unmatched",status_code="404"} 44
+http_requests_total{method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_requests_total{method="DELETE",route="unmatched",status_code="404"} 13
+http_requests_total{method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_requests_total{method="POST",route="/api/tasks",status_code="400"} 1
+
+# HELP http_request_duration_seconds HTTP request duration in seconds
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.005",method="GET",route="/health",status_code="200"} 17
+http_request_duration_seconds_bucket{le="0.01",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.025",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.05",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.1",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.25",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.5",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="1",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="2.5",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="5",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="+Inf",method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_sum{method="GET",route="/health",status_code="200"} 0.022835636
+http_request_duration_seconds_count{method="GET",route="/health",status_code="200"} 18
+http_request_duration_seconds_bucket{le="0.005",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.01",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.025",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.05",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.1",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.25",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.5",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="1",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="2.5",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="5",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="+Inf",method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_sum{method="GET",route="/api/tasks",status_code="200"} 0.0019891559999999997
+http_request_duration_seconds_count{method="GET",route="/api/tasks",status_code="200"} 2
+http_request_duration_seconds_bucket{le="0.005",method="POST",route="/api/tasks",status_code="201"} 120
+http_request_duration_seconds_bucket{le="0.01",method="POST",route="/api/tasks",status_code="201"} 121
+http_request_duration_seconds_bucket{le="0.025",method="POST",route="/api/tasks",status_code="201"} 121
+http_request_duration_seconds_bucket{le="0.05",method="POST",route="/api/tasks",status_code="201"} 124
+http_request_duration_seconds_bucket{le="0.1",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="0.25",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="0.5",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="1",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="2.5",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="5",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="+Inf",method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_sum{method="POST",route="/api/tasks",status_code="201"} 0.46136626000000014
+http_request_duration_seconds_count{method="POST",route="/api/tasks",status_code="201"} 128
+http_request_duration_seconds_bucket{le="0.005",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.01",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.025",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.05",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.1",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.25",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.5",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="1",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="2.5",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="5",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="+Inf",method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_sum{method="GET",route="/api/tasks/:id",status_code="404"} 0.0027992909999999998
+http_request_duration_seconds_count{method="GET",route="/api/tasks/:id",status_code="404"} 3
+http_request_duration_seconds_bucket{le="0.005",method="PUT",route="/api/tasks/:id",status_code="404"} 28
+http_request_duration_seconds_bucket{le="0.01",method="PUT",route="/api/tasks/:id",status_code="404"} 28
+http_request_duration_seconds_bucket{le="0.025",method="PUT",route="/api/tasks/:id",status_code="404"} 29
+http_request_duration_seconds_bucket{le="0.05",method="PUT",route="/api/tasks/:id",status_code="404"} 29
+http_request_duration_seconds_bucket{le="0.1",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="0.25",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="0.5",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="1",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="2.5",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="5",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="+Inf",method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_sum{method="PUT",route="/api/tasks/:id",status_code="404"} 0.102715207
+http_request_duration_seconds_count{method="PUT",route="/api/tasks/:id",status_code="404"} 30
+http_request_duration_seconds_bucket{le="0.005",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.01",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.025",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.05",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.1",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.25",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.5",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="1",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="2.5",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="5",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="+Inf",method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_sum{method="DELETE",route="/api/tasks/:id",status_code="404"} 0.001101838
+http_request_duration_seconds_count{method="DELETE",route="/api/tasks/:id",status_code="404"} 1
+http_request_duration_seconds_bucket{le="0.005",method="GET",route="unmatched",status_code="404"} 43
+http_request_duration_seconds_bucket{le="0.01",method="GET",route="unmatched",status_code="404"} 43
+http_request_duration_seconds_bucket{le="0.025",method="GET",route="unmatched",status_code="404"} 43
+http_request_duration_seconds_bucket{le="0.05",method="GET",route="unmatched",status_code="404"} 43
+http_request_duration_seconds_bucket{le="0.1",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="0.25",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="0.5",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="1",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="2.5",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="5",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="+Inf",method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_sum{method="GET",route="unmatched",status_code="404"} 0.07977311899999998
+http_request_duration_seconds_count{method="GET",route="unmatched",status_code="404"} 44
+http_request_duration_seconds_bucket{le="0.005",method="PUT",route="/api/tasks/:id",status_code="200"} 91
+http_request_duration_seconds_bucket{le="0.01",method="PUT",route="/api/tasks/:id",status_code="200"} 91
+http_request_duration_seconds_bucket{le="0.025",method="PUT",route="/api/tasks/:id",status_code="200"} 92
+http_request_duration_seconds_bucket{le="0.05",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="0.1",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="0.25",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="0.5",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="1",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="2.5",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="5",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="+Inf",method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_sum{method="PUT",route="/api/tasks/:id",status_code="200"} 0.10446419900000004
+http_request_duration_seconds_count{method="PUT",route="/api/tasks/:id",status_code="200"} 93
+http_request_duration_seconds_bucket{le="0.005",method="DELETE",route="unmatched",status_code="404"} 12
+http_request_duration_seconds_bucket{le="0.01",method="DELETE",route="unmatched",status_code="404"} 12
+http_request_duration_seconds_bucket{le="0.025",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="0.05",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="0.1",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="0.25",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="0.5",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="1",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="2.5",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="5",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="+Inf",method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_sum{method="DELETE",route="unmatched",status_code="404"} 0.020656173000000003
+http_request_duration_seconds_count{method="DELETE",route="unmatched",status_code="404"} 13
+http_request_duration_seconds_bucket{le="0.005",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.01",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.025",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.05",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.1",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.25",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.5",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="1",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="2.5",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="5",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="+Inf",method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_sum{method="DELETE",route="/api/tasks/:id",status_code="200"} 0.000769701
+http_request_duration_seconds_count{method="DELETE",route="/api/tasks/:id",status_code="200"} 1
+http_request_duration_seconds_bucket{le="0.005",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.01",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.025",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.05",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.1",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.25",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="0.5",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="1",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="2.5",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="5",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_bucket{le="+Inf",method="POST",route="/api/tasks",status_code="400"} 1
+http_request_duration_seconds_sum{method="POST",route="/api/tasks",status_code="400"} 0.000402248
+http_request_duration_seconds_count{method="POST",route="/api/tasks",status_code="400"} 1

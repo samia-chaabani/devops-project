@@ -23,7 +23,7 @@ spec:
         runAsUser: 1000
       containers:
         - name: task-manager
-          image: samiachaabani45git checkout main/devops-project:latest   # replaced by CI, or edit it yourself
+          image: image: samiachaabani45/devops-project:latest  # replaced by CI, or edit it yourself
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
